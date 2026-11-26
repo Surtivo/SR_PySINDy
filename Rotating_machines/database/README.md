@@ -4,9 +4,9 @@ Os testes retirados do dataset COMFAULDA para rodar via scripts do Colab.
 
 Foram retirados do dataset os seguintes dados:
 
-- Operação normal:
-    - Rotação do motor em 12.82Hz;
-    - Rotação do motor em 13.77Hz.
+- Operação normal (dados arredondados):
+    - Rotação do motor em torno de 13Hz;
+    - Rotação do motor em torno de 14Hz.
 
 - Falhas únicas:
     - Horizontal_misalignment_0_5mm;
